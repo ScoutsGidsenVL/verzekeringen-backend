@@ -15,7 +15,7 @@ name = "verzekeringen-backend"
 version = "0.1.0"
 requires-python = ">=3.11"
 dependencies = [
-    "boto3>=1.44.7",
+    "boto3>=1.44.17",
     "django>=5.2,<6.0",
     "dj-email-url>=1.0",
     "django-anymail[sendinblue]>=10.2",
@@ -29,7 +29,7 @@ dependencies = [
     "gunicorn>=26,<27",
     "jsonfield>=3.1",
     "mozilla-django-oidc>=2.0", # @TODO
-    "packaging>=23.2",
+    "packaging>=26.4",
     "pdfrw>=0.4",
     "psycopg2-binary>=2.9",
     "pyjwt>=2.3",
