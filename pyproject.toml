@@ -15,7 +15,7 @@ name = "verzekeringen-backend"
 version = "0.1.0"
 requires-python = ">=3.11"
 dependencies = [
-    "boto3>=1.44.17",
+    "boto3>=1.45.3",
     "django>=5.2,<6.0",
     "dj-email-url>=1.0",
     "django-anymail[sendinblue]>=15.3",
@@ -25,7 +25,7 @@ dependencies = [
     "django-storages>=1.11",
     "djangorestframework>=3.18",
     "drf-yasg>=1.21.4",
-    "environs>=10.0",
+    "environs>=15.3.0",
     "gunicorn>=26,<27",
     "jsonfield>=3.1",
     "mozilla-django-oidc>=2.0", # @TODO
@@ -35,16 +35,16 @@ dependencies = [
     "pyjwt>=2.3",
     "PyYAML>=6.0",
     # scouts-auth = {git = "ssh://git@gitlab.inuits.io:2224/boro/scouts_auth.git", rev = "master"}  # @TODO
-    "urllib3>=2.8.0",
+    "urllib3>=2.8.1",
 ]
 
 [dependency-groups]
 # tools voor ontwikkeling en CI; Ansible installeert met --no-dev
 dev = [
-    "black>=24.4.2",
+    "black>=26.12.0",
     "pytest>=8.3",
     "pytest-django>=4.10",
-    "ruff>=0.17.6",
+    "ruff>=0.17.8",
 ]
 
 [tool.uv]
